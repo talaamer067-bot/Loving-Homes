@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحجز المخصص | Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar">
+        <span>أدوات المساعدة:</span>
+        <button onclick="toggleDarkMode()">🌙/☀️ الوضع الليلي</button>
+        <button onclick="changeFontSize(1)">A+ تكبير الخط</button>
+        <button onclick="changeFontSize(-1)">A- تصغير الخط</button>
+        <button onclick="readPageOutLoud()">🔊 استمع للتعليمات</button>
+    </div>
+
+    <header>
+        <div class="logo">Loving Homes</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html">الحزم والأسعار</a></li>
+                <li><a href="custom-booking.html" style="color: var(--primary-color);">الحجز المخصص</a></li>
+                <li><a href="owner-guide.html">دليل المالك</a></li>
+                <li><a href="policies.html">السياسات</a></li>
+                <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-section">
+        <h2>طلب حجز مخصص</h2>
+        <p id="about-text">هذا القسم مخصص للإقامات الطويلة أو للكلاب التي تحتاج إلى عناية طبية أو سلوكية خاصة. يرجى تزويدنا بالتفاصيل وسنقوم بالتواصل معكم لترتيب الحزمة المناسبة.</p>
+    </section>
+
+    <div style="text-align: center; margin-bottom: 20px;">
+        <img src="13+ Cozy Outdoor Dog Bed Ideas for Your Pet.jpg" alt="رعاية خاصة للكلاب" style="width: 90%; max-width: 600px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    </div>
+
+    <div class="form-container">
+        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 25px; border-bottom: 2px solid var(--primary-color); padding-bottom: 15px;">
+             <img src="AZL1 Life Concept Dog House Outdoor Indoor, Weatherproof Dog House with Elevated Floor and Air Vents for Small to Medium Dogs, Easy Clean & Assemble,.jpg" alt="أيقونة الرعاية" style="width: 60px; height: 60px; border-radius: 50%;">
+             <h3 style="margin: 0; color: var(--primary-color);">بيانات الحجز المخصص</h3>
+        </div>
+
+        <form id="customBookingForm">
+            <div class="form-group">
+                <label for="dogName">اسم الكلب:</label>
+                <input type="text" id="dogName" name="dogName" placeholder="أدخل اسم كلبك" required>
+            </div>
+
+            <div class="form-group">
+                <label for="stayDuration">مدة الإقامة المتوقعة (بالأيام):</label>
+                <input type="number" id="stayDuration" name="stayDuration" min="1" placeholder="مثال: 15" required>
+            </div>
+
+            <div class="form-group">
+                <label for="specialNeeds">متطلبات إضافية / طبية:</label>
+                <textarea id="specialNeeds" name="specialNeeds" rows="4" placeholder="اذكر أي أدوية، نظام غذائي خاص، أو سلوكيات معينة نجب مراعاتها..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">رقم هاتف التواصل:</label>
+                <input type="tel" id="phone" name="phone" placeholder="07XXXXXXXX" required>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">إرسال طلب الترتيب المخصص</button>
+        </form>
+        <div id="formMessage" class="form-alert" style="display: none;"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Loving Homes Dog Hotel. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

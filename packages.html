@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحزم والأسعار | Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar">
+        <span>أدوات المساعدة:</span>
+        <button onclick="toggleDarkMode()">🌙/☀️ الوضع الليلي</button>
+        <button onclick="changeFontSize(1)">A+ تكبير الخط</button>
+        <button onclick="changeFontSize(-1)">A- تصغير الخط</button>
+        <button onclick="readPageOutLoud()">🔊 استمع للتفاصيل</button>
+    </div>
+
+    <header>
+        <div class="logo">Loving Homes</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html" style="color: var(--primary-color);">الحزم والأسعار</a></li>
+                <li><a href="custom-booking.html">الحجز المخصص</a></li>
+                <li><a href="owner-guide.html">دليل المالك</a></li>
+                <li><a href="policies.html">السياسات</a></li>
+                <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-section">
+        <h2>قائمة الحزم والخدمات المتاحة</h2>
+        <p id="about-text">لقد صممنا حزمنا بعناية لتناسب شخصية كل كلب واحتياجاته اليومية، مع ضمان أعلى مستويات الرفاهية.</p>
+    </section>
+
+    <div class="packages-section">
+        
+        <div class="package-card premium">
+            <div class="package-header" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=400') center/cover;">
+                <h3 style="color: white;">الحزمة المميزة</h3>
+                <p style="color: #eee;">للرفاهية القصوى</p>
+            </div>
+            <div class="package-body">
+                <ul class="package-features-list">
+                    <li>المشي 4 مرات يوميا</li>
+                    <li>ممارسة 4 أنشطة ترفيهية يوميا</li>
+                    <li>مساحة عشب خاصة للكلب</li>
+                    <li>تحديثات وصور يومية تصلك لهاتفك</li>
+                    <li>مكافآت يومية (حسب الاتفاق مع المالك)</li>
+                </ul>
+                <a href="contact.html" class="btn" style="width: 100%; text-align: center;">طلب الحزمة المميزة</a>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <div class="package-header" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?q=80&w=400') center/cover;">
+                <h3 style="color: white;">الحزمة الكلاسيكية</h3>
+                <p style="color: #eee;">توازن مثالي بين المرح والراحة</p>
+            </div>
+            <div class="package-body">
+                <ul class="package-features-list">
+                    <li>المشي 3 مرات يوميا</li>
+                    <li>ممارسة 3 أنشطة يوميا</li>
+                    <li>حظيرة لعب داخلية مجهزة</li>
+                    <li>منطقة مخصصة للاسترخاء والهدوء</li>
+                    <li>جلسة حلاقة وتنظيف (Grooming)</li>
+                </ul>
+                <a href="contact.html" class="btn" style="width: 100%; text-align: center;">طلب الحزمة الكلاسيكية</a>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <div class="package-header" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=400') center/cover;">
+                <h3 style="color: white;">حزمة اليوم</h3>
+                <p style="color: #eee;">ليوم مليء بالحيوية</p>
+            </div>
+            <div class="package-body">
+                <ul class="package-features-list">
+                    <li>المشي مرتين يوميا</li>
+                    <li>منطقة لعب خارجية واسعة</li>
+                    <li>استخدام مسار الرشاقة (Agility)</li>
+                    <li>نشاط "حفر حفرة بالرمال"</li>
+                    <li>إقامة نهارية شاملة</li>
+                </ul>
+                <a href="contact.html" class="btn" style="width: 100%; text-align: center;">طلب حزمة اليوم</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="custom-notice" style="display: flex; align-items: center; gap: 20px; text-align: right;">
+        <img src="download (28).jpg" alt="رعاية خاصة" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color);">
+        <div>
+            <h3> هل تحتاج لشيء خاص؟</h3>
+            <p>تتوفر لدينا **حزم مخصصة للإقامات الطويلة** أو للكلاب ذات المتطلبات الإضافية. 
+            يرجى الاتصال بنا مباشرة لترتيب أي حزمة مخصصة تناسب احتياجات كلبكم الفريدة.</p>
+            <a href="contact.html" style="color: var(--primary-color); font-weight: bold;">اضغط هنا للاتصال بنا</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Loving Homes Dog Hotel. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

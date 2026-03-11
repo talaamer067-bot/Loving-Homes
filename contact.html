@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar">
+        <span>أدوات المساعدة:</span>
+        <button onclick="toggleDarkMode()">🌙/☀️ الوضع الليلي</button>
+        <button onclick="changeFontSize(1)">A+ تكبير الخط</button>
+        <button onclick="changeFontSize(-1)">A- تصغير الخط</button>
+        <button onclick="readPageOutLoud()">🔊 استمع لمعلومات الاتصال</button>
+    </div>
+
+    <header>
+        <div class="logo">Loving Homes</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html">الحزم والأسعار</a></li>
+                <li><a href="custom-booking.html">الحجز المخصص</a></li>
+                <li><a href="owner-guide.html">دليل المالك</a></li>
+                <li><a href="policies.html">السياسات</a></li>
+                <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html" style="color: var(--primary-color);">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-section">
+        <h2>تواصل معنا</h2>
+        <p id="contact-intro">نحن هنا للإجابة على كافة استفساراتكم وترتيب زياراتكم. لا تترددوا في الاتصال بنا.</p>
+    </section>
+
+    <main class="contact-wrapper">
+        
+        <div class="contact-info-card">
+            <h3>معلومات الاتصال</h3>
+            <div class="info-item">
+                📍 <strong>الموقع:</strong> شارع الملك حسين، معان، الأردن.
+            </div>
+            <div class="info-item">
+                📞 <strong>الهاتف:</strong> 079-000-0000
+            </div>
+            <div class="info-item">
+                📧 <strong>البريد الإلكتروني:</strong> talaamer@gmail.com
+            </div>
+            <div class="info-item">
+                 <strong>ساعات العمل:</strong> متاحون لاستقبال الكلاب (المكتب الإداري: 9 ص - 9 م).
+            </div>
+            
+            <div class="map-container" style="margin-top: 20px; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13734.783693246838!2d35.7314979!3d30.1947253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1503e44503923a1f%3A0x9043e6205e94b079!2sMa&#39;an!5e0!3m2!1sen!2sjo!4v1710000000000!5m2!1sen!2sjo" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="contact-form-card">
+            <h3>أرسل لنا رسالة</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="userName">الاسم الكامل:</label>
+                    <input type="text" id="userName" placeholder="أدخل اسمك الكامل" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userEmail">البريد الإلكتروني:</label>
+                    <input type="email" id="userEmail" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">الموضوع:</label>
+                    <input type="text" id="subject" placeholder="عن ماذا تود الاستفسار؟">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">الرسالة:</label>
+                    <textarea id="message" rows="5" placeholder="اكتب استفسارك هنا بالتفصيل..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; cursor: pointer;">إرسال الرسالة</button>
+            </form>
+            <div id="contactAlert" class="form-alert" style="display: none;"></div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Loving Homes Dog Hotel. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
